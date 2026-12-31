@@ -1,0 +1,13 @@
+node_modules
+.next
+.env
+.env.*
+!.env.local.example
+npm-debug.log*
+.DS_Store
+.vercel
+
+# 지원자·임직원 원본 파일(개인정보)은 어떤 이름이든 올리지 않습니다.
+*.xlsx
+*.xls
+*.csv
